@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Calculator - Advanced & Viral</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+    <div class="hearts" id="hearts"></div>
+    <div class="container">
+        <h1>💕 Love Calculator 💕</h1>
+        <button id="theme-toggle">Switch to Dark Theme</button>
+        <br>
+        <input type="text" id="name1" placeholder="Your Name">
+        <input type="date" id="bday1" placeholder="Your Birthdate">
+        <br>
+        <input type="text" id="name2" placeholder="Partner's Name">
+        <input type="date" id="bday2" placeholder="Partner's Birthdate">
+        <br>
+        <button id="calculate">Calculate Love</button>
+        <div class="meter">
+            <div class="meter-fill" id="meter-fill"></div>
+        </div>
+        <div class="result" id="result" style="display: none;">
+            <p id="percentage"></p>
+            <p id="zodiac"></p>
+            <div class="story" id="story"></div>
+        </div>
+        <div class="share-card" id="share-card" style="display: none;">
+            <h3>Share Your Love Card!</h3>
+            <canvas id="love-canvas" width="400" height="300"></canvas>
+            <br>
+            <button id="download">Download Image</button>
+        </div>
+        <br>
+        <button id="voice-toggle">Announce Result (Voice)</button>
+        <button id="music-toggle">Play Mood Music</button>
+        <audio id="music" loop>
+            <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav"> <!-- Placeholder; replace with actual romantic music URLs -->
+        </audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
