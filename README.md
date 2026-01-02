@@ -10,7 +10,7 @@ A fun and viral Love Calculator web app built using HTML, CSS, and JavaScript.
 - Mobile responsive design
 
 ## 🌐 Live Demo
-https://your-username.github.io/love-calculator/
+https://github.com/nehajaiz/Love-Calculator/
 
 ## 📸 Screenshot
 ![Preview](screenshots/preview.png)
