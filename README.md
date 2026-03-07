@@ -18,3 +18,6 @@ https://github.com/nehajaiz/Love-Calculator/
 - HTML
 - CSS
 - JavaScript
+
+
+⭐ If you like this project, give it a star!
